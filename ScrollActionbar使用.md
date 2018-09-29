@@ -1,4 +1,5 @@
-# 1. StatusBarUtil.setImmersionStatusBar(this);
+# 1. 设置全屏显示：
+     StatusBarUtil.setImmersionStatusBar(this);
 
 # 2. 设置：
         scrollView.setOnScrollChanging(imageView, new ObservableScrollView.OnOperateListener() {
@@ -23,7 +24,7 @@
         });
 
 # 3. 滚动问题：
-   <com.sinothk.widget.scrollActionbar.scrollView.ObservableScrollView
+     <com.sinothk.widget.scrollActionbar.scrollView.ObservableScrollView
         android:id="@+id/scrollview"
         android:layout_width="match_parent"
         android:layout_height="match_parent">
